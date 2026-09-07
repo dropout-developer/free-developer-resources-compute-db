@@ -1,0 +1,30 @@
+name: Update or Deprecated Free Tier
+description: Report a changed limit, deprecated free tier, or broken link
+title: "[Update Tier]: "
+labels: ["maintenance", "quota-update"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Provider / Resource Name
+      placeholder: e.g., Supabase
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: What Changed?
+      options:
+        - Limits or allowances updated
+        - Free tier discontinued
+        - Credit card requirement added
+        - Broken link or URL changed
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Description of Changes
+      placeholder: Describe what changed with reference to official announcement or pricing page.
+    validations:
+      required: true

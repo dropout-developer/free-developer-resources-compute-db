@@ -1,0 +1,56 @@
+name: Suggest a New Free Resource
+description: Recommend a genuine always-free developer resource or hosting tier
+title: "[New Resource]: "
+labels: ["enhancement", "resource-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping expand this directory! Please verify that the tool has a **permanent free tier**, not an expiring 14 or 30 day trial.
+  - type: input
+    id: name
+    attributes:
+      label: Resource / Provider Name
+      placeholder: e.g., Cloudflare Pages
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Compute & Containers
+        - Frontend & Edge
+        - Databases & Caching
+        - Object Storage
+        - Authentication
+        - CI/CD & Cron
+        - Monitoring & Logs
+        - Developer Tools
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official Pricing / Website URL
+      placeholder: https://example.com/pricing
+    validations:
+      required: true
+  - type: textarea
+    id: free_tier
+    attributes:
+      label: Verified Free Allowance Details
+      placeholder: Explain what is included in the free tier (e.g., RAM, storage, request limits, bandwidth).
+    validations:
+      required: true
+  - type: dropdown
+    id: card_required
+    attributes:
+      label: Is a Credit Card Required at Sign-up?
+      options:
+        - "No"
+        - "Yes (Verification only)"
+        - "Yes"
+    validations:
+      required: true

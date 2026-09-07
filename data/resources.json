@@ -1,0 +1,208 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Free Developer Resources Dataset",
+  "description": "Verified permanent free tiers for cloud compute, serverless databases, zero-egress storage, and developer tooling.",
+  "source": "https://dropoutdeveloper.in/free-developer-resources/",
+  "updatedAt": "2026-09-07",
+  "categories": [
+    "Compute & Containers",
+    "Frontend & Edge",
+    "Databases & Caching",
+    "Object Storage",
+    "Authentication",
+    "CI/CD & Cron",
+    "Monitoring & Logs",
+    "Developer Tools"
+  ],
+  "resources": [
+    {
+      "name": "Oracle Cloud Infrastructure (OCI) Always Free",
+      "category": "Compute & Containers",
+      "url": "https://www.oracle.com/cloud/free/",
+      "freeTier": "Up to 4 ARM Ampere A1 OCPUs, 24 GB RAM, 200 GB Block Storage, 10 TB monthly egress",
+      "cardRequired": true,
+      "bestFor": "Heavy backend APIs, Docker daemons, background workers",
+      "tags": ["vps", "vm", "arm", "docker", "always-free"]
+    },
+    {
+      "name": "Google Cloud Run",
+      "category": "Compute & Containers",
+      "url": "https://cloud.google.com/run",
+      "freeTier": "2M requests/mo, 180k vCPU-seconds, 360k GiB-seconds, 1 GB outbound data transfer",
+      "cardRequired": true,
+      "bestFor": "Autoscaling containerized microservices and on-demand APIs",
+      "tags": ["serverless", "containers", "docker", "microservices", "scale-to-zero"]
+    },
+    {
+      "name": "Google Compute Engine (GCE) e2-micro",
+      "category": "Compute & Containers",
+      "url": "https://cloud.google.com/free",
+      "freeTier": "1 e2-micro VM (1 GB RAM, 2 shared vCPUs, 30 GB standard persistent disk) in US regions",
+      "cardRequired": true,
+      "bestFor": "Bastion hosts, small cron workers, lightweight reverse proxy",
+      "tags": ["vps", "vm", "linux", "google-cloud"]
+    },
+    {
+      "name": "Cloudflare Pages",
+      "category": "Frontend & Edge",
+      "url": "https://pages.cloudflare.com/",
+      "freeTier": "Unlimited bandwidth, unlimited requests, 500 builds/month, 100 custom domains with SSL",
+      "cardRequired": false,
+      "bestFor": "React, Angular, Vue, Next.js SSG, Astro and static sites",
+      "tags": ["frontend", "cdn", "edge", "jamstack", "unlimited-bandwidth"]
+    },
+    {
+      "name": "Cloudflare Workers",
+      "category": "Frontend & Edge",
+      "url": "https://workers.cloudflare.com/",
+      "freeTier": "100,000 requests/day, 10ms CPU time per request across 300+ edge locations",
+      "cardRequired": false,
+      "bestFor": "Edge routing, API proxies, webhook handling, and serverless logic",
+      "tags": ["serverless", "edge", "workers", "javascript", "rust"]
+    },
+    {
+      "name": "Vercel",
+      "category": "Frontend & Edge",
+      "url": "https://vercel.com/",
+      "freeTier": "100 GB bandwidth/month, automatic preview URLs for every git branch",
+      "cardRequired": false,
+      "bestFor": "Next.js, React, and frontend deployment with preview environments",
+      "tags": ["nextjs", "frontend", "git-deploy", "edge"]
+    },
+    {
+      "name": "Netlify",
+      "category": "Frontend & Edge",
+      "url": "https://www.netlify.com/",
+      "freeTier": "100 GB bandwidth/month, 300 build minutes/month, forms handling",
+      "cardRequired": false,
+      "bestFor": "Static frontend hosting, forms, and serverless functions",
+      "tags": ["jamstack", "frontend", "forms", "deploy"]
+    },
+    {
+      "name": "Supabase",
+      "category": "Databases & Caching",
+      "url": "https://supabase.com/",
+      "freeTier": "2 PostgreSQL databases, 500 MB DB storage, 1 GB file storage, 50k MAUs Auth, Realtime",
+      "cardRequired": false,
+      "bestFor": "Relational application databases, user authentication, and realtime subscriptions",
+      "tags": ["postgres", "database", "auth", "realtime", "pgvector"]
+    },
+    {
+      "name": "Neon Serverless Postgres",
+      "category": "Databases & Caching",
+      "url": "https://neon.tech/",
+      "freeTier": "0.5 GB storage, 100 Compute Unit hours/month, up to 10 instant git-like schema branches",
+      "cardRequired": false,
+      "bestFor": "Auto-scaling serverless SQL with instant staging branches for PRs",
+      "tags": ["postgres", "serverless", "branching", "scale-to-zero"]
+    },
+    {
+      "name": "Turso (libSQL)",
+      "category": "Databases & Caching",
+      "url": "https://turso.tech/",
+      "freeTier": "5 GB storage, 100 databases, 500 Million row reads/month",
+      "cardRequired": false,
+      "bestFor": "Ultra-low latency edge data, microservices, multi-tenant databases",
+      "tags": ["sqlite", "libsql", "edge-database", "distributed"]
+    },
+    {
+      "name": "Upstash Redis",
+      "category": "Databases & Caching",
+      "url": "https://upstash.com/",
+      "freeTier": "500,000 commands/month, 256 MB memory, REST/HTTP API support",
+      "cardRequired": false,
+      "bestFor": "Rate limiting, session storage, caching, and serverless edge functions",
+      "tags": ["redis", "cache", "rate-limiting", "serverless"]
+    },
+    {
+      "name": "Cloudflare R2",
+      "category": "Object Storage",
+      "url": "https://www.cloudflare.com/developer-platform/r2/",
+      "freeTier": "10 GB storage/month, 10M read / 1M write ops, ZERO egress fees, S3 compatible",
+      "cardRequired": true,
+      "bestFor": "User file uploads, profile avatars, documents, and media hosting",
+      "tags": ["s3", "storage", "zero-egress", "cloudflare"]
+    },
+    {
+      "name": "Backblaze B2",
+      "category": "Object Storage",
+      "url": "https://www.backblaze.com/cloud-storage",
+      "freeTier": "10 GB free persistent storage, free egress via Cloudflare Bandwidth Alliance",
+      "cardRequired": false,
+      "bestFor": "Backups, large media archives, and S3-compatible cloud storage",
+      "tags": ["storage", "backup", "b2", "s3"]
+    },
+    {
+      "name": "Clerk",
+      "category": "Authentication",
+      "url": "https://clerk.com/",
+      "freeTier": "10,000 Monthly Active Users (MAU), pre-built UI components, MFA, First-Day-Free",
+      "cardRequired": false,
+      "bestFor": "Full-featured user authentication with modern drop-in UI and social login",
+      "tags": ["auth", "jwt", "oauth", "mfa", "login"]
+    },
+    {
+      "name": "Supabase Auth",
+      "category": "Authentication",
+      "url": "https://supabase.com/auth",
+      "freeTier": "50,000 MAUs, Row Level Security (RLS) integration, Magic links, Phone OTP, Social OAuth",
+      "cardRequired": false,
+      "bestFor": "Secure Postgres-native authentication and authorization",
+      "tags": ["auth", "postgres-rls", "jwt", "magic-link"]
+    },
+    {
+      "name": "GitHub Actions",
+      "category": "CI/CD & Cron",
+      "url": "https://github.com/features/actions",
+      "freeTier": "2,000 runner minutes/month for private repos, UNLIMITED for public open-source repos",
+      "cardRequired": false,
+      "bestFor": "Continuous integration, automated testing, docker builds, and deployment",
+      "tags": ["cicd", "automation", "devops", "testing"]
+    },
+    {
+      "name": "cron-job.org",
+      "category": "CI/CD & Cron",
+      "url": "https://cron-job.org/",
+      "freeTier": "Unlimited scheduled HTTP executions down to 1-minute intervals, failure alerts",
+      "cardRequired": false,
+      "bestFor": "Keeping free databases alive, running scheduled syncs, and uptime pings",
+      "tags": ["cron", "scheduler", "keep-alive", "monitoring"]
+    },
+    {
+      "name": "Better Stack",
+      "category": "Monitoring & Logs",
+      "url": "https://betterstack.com/",
+      "freeTier": "10 uptime monitors (3-min checks), status page with custom domain, 1 GB logs/month",
+      "cardRequired": false,
+      "bestFor": "Uptime monitoring, incident alerts, and cloud logging",
+      "tags": ["uptime", "monitoring", "status-page", "logs"]
+    },
+    {
+      "name": "Sentry",
+      "category": "Monitoring & Logs",
+      "url": "https://sentry.io/",
+      "freeTier": "5,000 error events and 10,000 performance transactions/month",
+      "cardRequired": false,
+      "bestFor": "Realtime frontend & backend application error and exception tracking",
+      "tags": ["error-tracking", "telemetry", "debugging", "observability"]
+    },
+    {
+      "name": "Online JSON Formatter",
+      "category": "Developer Tools",
+      "url": "https://dropoutdeveloper.in/json-formatter",
+      "freeTier": "100% Free browser-based utility, zero tracking, local client-side execution",
+      "cardRequired": false,
+      "bestFor": "Inspecting, formatting, validating, and testing JSON payloads without server requests",
+      "tags": ["tools", "json", "formatter", "developer-utility"]
+    },
+    {
+      "name": "LLM Token Counter & Estimator",
+      "category": "Developer Tools",
+      "url": "https://dropoutdeveloper.in/token-counter",
+      "freeTier": "100% Free browser-based token counting and cost estimator for GPT-4o, Claude, Gemini",
+      "cardRequired": false,
+      "bestFor": "Preventing unexpected AI API bills before executing LLM batches",
+      "tags": ["tools", "ai", "token-counter", "llm", "cost-estimator"]
+    }
+  ]
+}
