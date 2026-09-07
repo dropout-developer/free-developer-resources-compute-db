@@ -340,4 +340,4 @@ Please read our [Contributing Guide](CONTRIBUTING.md) and submit a Pull Request.
 
 This repository and all curated datasets are open source and available under the [MIT License](LICENSE).
 
-Maintained with ❤️ by [Dropout Developer](https://dropoutdeveloper.in) — *Empowering developers with free tools, guides, and roadmaps.*
+Maintained with ❤️ by [Dropout Developer](https://dropoutdeveloper.in). *Empowering developers with free tools, guides, and roadmaps.*
