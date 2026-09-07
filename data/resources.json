@@ -12,6 +12,11 @@
     "Authentication",
     "CI/CD & Cron",
     "Monitoring & Logs",
+    "Transactional Email",
+    "Vector Databases & AI",
+    "NoSQL Databases",
+    "Tunneling & Ingress",
+    "Search & Autocomplete",
     "Developer Tools"
   ],
   "resources": [
@@ -221,6 +226,96 @@
       "cardRequired": false,
       "bestFor": "Autonomous AI coding assistance, app scaffolding, and error debugging",
       "tags": ["ai-assistant", "ai-agent", "app-builder", "code-generator", "debugger"]
+    },
+    {
+      "name": "Resend",
+      "category": "Transactional Email",
+      "url": "https://resend.com/",
+      "freeTier": "3,000 emails/month (100 emails/day cap), 3 verified domains, React Email support, 30-day logs",
+      "cardRequired": false,
+      "bestFor": "User verification OTPs, password reset emails, and transactional notifications",
+      "tags": ["email", "transactional-email", "smtp", "react-email"]
+    },
+    {
+      "name": "Brevo (formerly Sendinblue)",
+      "category": "Transactional Email",
+      "url": "https://www.brevo.com/",
+      "freeTier": "300 emails/day (~9,000 emails/month), unlimited contact storage, SMTP relay",
+      "cardRequired": false,
+      "bestFor": "SMTP relay, transactional alerts, and automated user emails",
+      "tags": ["email", "smtp", "marketing-automation", "newsletter"]
+    },
+    {
+      "name": "Qdrant Cloud",
+      "category": "Vector Databases & AI",
+      "url": "https://qdrant.tech/",
+      "freeTier": "1 free single-node cluster (1 GB RAM, 0.5 vCPU, 4 GB SSD storage, ~1M vectors)",
+      "cardRequired": false,
+      "bestFor": "Semantic search, RAG retrieval, and vector memory for AI agents",
+      "tags": ["vector-database", "ai", "embeddings", "rag", "semantic-search"]
+    },
+    {
+      "name": "Pinecone (Serverless Starter)",
+      "category": "Vector Databases & AI",
+      "url": "https://www.pinecone.io/",
+      "freeTier": "2 GB index storage, 2M write units/month, 1M read units/month, up to 5 serverless indexes",
+      "cardRequired": false,
+      "bestFor": "Serverless vector search, AI agent retrieval, and document indexing",
+      "tags": ["vector-database", "serverless", "ai", "rag", "embeddings"]
+    },
+    {
+      "name": "MongoDB Atlas (M0)",
+      "category": "NoSQL Databases",
+      "url": "https://www.mongodb.com/",
+      "freeTier": "512 MB storage, shared RAM/vCPU across 3-node replica set, MongoDB 8.0 support",
+      "cardRequired": false,
+      "bestFor": "Flexible JSON document storage, product catalogs, and Mongoose backends",
+      "tags": ["mongodb", "nosql", "database", "document-store", "mongoose"]
+    },
+    {
+      "name": "Cloudflare Tunnel (cloudflared)",
+      "category": "Tunneling & Ingress",
+      "url": "https://www.cloudflare.com/products/tunnel/",
+      "freeTier": "100% Free with zero bandwidth limits, up to 1,000 tunnels, automatic SSL on custom domain",
+      "cardRequired": false,
+      "bestFor": "Safely exposing localhost, private servers, or Docker containers without port forwarding",
+      "tags": ["tunnel", "ingress", "cloudflare", "zero-trust", "ssl"]
+    },
+    {
+      "name": "smee.io",
+      "category": "Tunneling & Ingress",
+      "url": "https://smee.io/",
+      "freeTier": "Free webhook payload delivery proxy by GitHub",
+      "cardRequired": false,
+      "bestFor": "Forwarding external webhooks (Stripe, GitHub, Clerk) directly to localhost",
+      "tags": ["webhooks", "testing", "proxy", "github", "developer-tool"]
+    },
+    {
+      "name": "Algolia (Build Plan)",
+      "category": "Search & Autocomplete",
+      "url": "https://www.algolia.com/",
+      "freeTier": "10,000 search requests/month, 50,000 records, up to 10 distinct indices",
+      "cardRequired": false,
+      "bestFor": "Sub-millisecond typo-tolerant search, instant autocomplete, and faceted filtering",
+      "tags": ["search", "indexing", "autocomplete", "algolia"]
+    },
+    {
+      "name": "Kinde",
+      "category": "Authentication",
+      "url": "https://kinde.com/",
+      "freeTier": "10,500 Monthly Active Users (MAUs), 5 Monthly Active Organizations (MAO), MFA, RBAC",
+      "cardRequired": false,
+      "bestFor": "Modern B2B SaaS authentication with multi-tenancy and organization management",
+      "tags": ["auth", "b2b", "rbac", "multi-tenant", "sso"]
+    },
+    {
+      "name": "Koyeb (Hobby Tier)",
+      "category": "Compute & Containers",
+      "url": "https://www.koyeb.com/",
+      "freeTier": "1 Web Service (512 MB RAM, 0.1 vCPU, 2 GB SSD), 100 GB outbound bandwidth/month",
+      "cardRequired": false,
+      "bestFor": "Scale-to-zero container web services, background workers, and lightweight APIs",
+      "tags": ["containers", "docker", "paas", "scale-to-zero", "serverless"]
     }
   ]
 }

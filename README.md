@@ -30,11 +30,19 @@
 - [8. CI/CD & Automated Cron Jobs](#8-cicd--automated-cron-jobs)
 - [9. Monitoring, Uptime & Error Tracking](#9-monitoring-uptime--error-tracking)
 - [10. Browser-Based Developer Tools](#10-browser-based-developer-tools)
+- [11. Transactional Email & Messaging](#11-transactional-email--messaging)
+- [12. Vector Databases & AI Embeddings](#12-vector-databases--ai-embeddings)
+- [13. NoSQL & Document Databases](#13-nosql--document-databases)
+- [14. Local Tunneling, Webhooks & Ingress](#14-local-tunneling-webhooks--ingress)
+- [15. High-Speed Search & Autocomplete](#15-high-speed-search--autocomplete)
+- [16. Multi-Tenant Auth Alternatives](#16-multi-tenant-auth-alternatives)
+- [17. Scale-to-Zero Container Hosting](#17-scale-to-zero-container-hosting)
 - [🚀 Explore the Dropout Developer Platforms](#-explore-the-dropout-developer-platforms)
 - [🏗️ $0 Production Architecture Recipes](#️-0-production-architecture-recipes)
   - [Recipe A: The Modern Full-Stack App](#recipe-a-the-modern-full-stack-web-app)
   - [Recipe B: Heavy Backend & Background Workers](#recipe-b-heavy-backend--docker-workers)
   - [Recipe C: Edge-First Microservice API](#recipe-c-edge-first-microservice-api)
+  - [Recipe D: The Free AI Agent & RAG Stack](#recipe-d-the-free-ai-agent--rag-stack)
 - [🛡️ The "Never Get Billed" Survival Checklist](#️-the-never-get-billed-survival-checklist)
 - [🤖 Machine-Readable Data](#-machine-readable-data)
 - [🤝 Contributing](#-contributing)
@@ -65,6 +73,15 @@ Most cloud tutorials instruct beginners to spin up AWS EC2 instances, AWS RDS, o
 | **[Cloudflare R2](https://www.cloudflare.com/developer-platform/r2/)** | S3 Object Storage | 10 GB storage, 10M read / 1M write ops, **$0 Egress** | Yes (Verification) | User file uploads, profile avatars, PDFs, videos |
 | **[Upstash](https://upstash.com/)** | Serverless Redis | 500,000 commands/mo, 256 MB memory | **No** | Session storage, rate limiting, and API caching |
 | **[Clerk](https://clerk.com/)** | Auth & Identity | 10,000 Monthly Active Users (MAU) | **No** | Drop-in social login, passwordless OTP, MFA |
+| **[Kinde](https://kinde.com/)** | Auth & B2B Orgs | 10,500 MAUs, 5 Organizations, MFA, RBAC | **No** | B2B SaaS auth, multi-tenancy, enterprise SSO |
+| **[Resend](https://resend.com/)** | Transactional Email | 3,000 emails/mo (100/day cap), 3 domains | **No** | Auth verification emails, alerts, React Email |
+| **[Brevo](https://www.brevo.com/)** | Email / SMTP Relay | 300 emails/day (~9,000/mo), unlimited contacts | **No** | SMTP relay, notifications, newsletter lists |
+| **[Qdrant Cloud](https://qdrant.tech/)** | Vector Database (AI) | 1 GB RAM, 0.5 vCPU, 4 GB Disk (~1M vectors) | **No** | RAG search, LLM embeddings, AI memory store |
+| **[Pinecone](https://www.pinecone.io/)** | Serverless Vector DB | 2 GB index storage, 2M writes/mo, 1M reads/mo | **No** | Serverless semantic search & AI agent retrieval |
+| **[MongoDB Atlas](https://www.mongodb.com/)** | Document NoSQL | 512 MB storage, shared RAM, 3-node replica set | **No** | JSON document storage, catalog data, Mongoose |
+| **[Cloudflare Tunnel](https://www.cloudflare.com/products/tunnel/)** | Ingress & Tunneling | 1,000 tunnels, unlimited bandwidth, zero open ports | **No** | Secure webhook ingress, exposing localhost safely |
+| **[Algolia](https://www.algolia.com/)** | Search Engine | 10,000 search requests/mo, 50,000 records | **No** | Instant autocomplete, product search, fast filters |
+| **[Koyeb](https://www.koyeb.com/)** | Container Compute | 1 Web Service (512 MB RAM, 2 GB SSD), 100 GB egress | **No** | Scale-to-zero Docker web services & microservices |
 | **[GitHub Actions](https://github.com/features/actions)** | CI/CD | 2,000 free runner minutes/mo (Unlimited on public repos) | **No** | Automated tests, linting, and continuous deployment |
 
 ---
@@ -258,6 +275,124 @@ Eliminate local CLI overhead and test payloads directly inside the browser using
 
 ---
 
+## 11. Transactional Email & Messaging
+
+Every production application needs reliable email delivery for signup confirmations, OTPs, and alerts:
+
+### [Resend](https://resend.com/)
+- **Allocation**:
+  - **3,000 emails per month** with a hard daily cap of **100 emails per day**.
+  - Up to 3 verified custom domains.
+  - 1,000 marketing contacts.
+  - 30-day log and event retention.
+- **Why it matters**: Exceptional developer experience with native React Email support. You build email templates using modern React components instead of ancient table-based HTML.
+- **Credit Card Required**: No.
+
+### [Brevo (formerly Sendinblue)](https://www.brevo.com/)
+- **Allocation**:
+  - **300 emails per day** (approximately 9,000 emails per month).
+  - Unlimited contacts storage.
+  - SMTP relay and REST API support.
+- **Gotcha**: Free plan emails include a "Sent by Brevo" badge in the footer.
+- **Credit Card Required**: No.
+
+---
+
+## 12. Vector Databases & AI Embeddings
+
+If you are building AI agents, retrieval-augmented generation (RAG), or semantic search, specialized vector storage is required:
+
+### [Qdrant Cloud](https://qdrant.tech/)
+- **Allocation**:
+  - 1 permanent free single-node cluster.
+  - **1 GB RAM, 0.5 vCPU, 4 GB SSD storage**.
+  - Capacity to store and query roughly **1,000,000 vector embeddings** (at 768 dimensions).
+- **Inactivity Policy**: Free clusters suspend after 7 days of inactivity. You can reactivate them with one click from the dashboard (data is preserved for 4 weeks before deletion).
+- **Credit Card Required**: No.
+
+### [Pinecone (Serverless Starter Plan)](https://www.pinecone.io/)
+- **Allocation**:
+  - Up to **2 GB** of index storage.
+  - 2,000,000 write units and 1,000,000 read units per month.
+  - Up to 5 serverless indexes in AWS `us-east-1`.
+- **Inactivity Policy**: Inactive indexes are archived after 7 days into collections that can be recreated quickly.
+- **Credit Card Required**: No.
+
+---
+
+## 13. NoSQL & Document Databases
+
+For projects that require schema flexibility and JSON document storage:
+
+### [MongoDB Atlas (M0 Cluster)](https://www.mongodb.com/)
+- **Allocation**:
+  - **512 MB** permanent storage.
+  - Shared RAM and shared vCPU across a 3-node replica set.
+  - MongoDB 8.0 support with native drivers for Node.js, Python, Go, and Java.
+- **Gotcha**: Automated backups are not included in M0. Clusters without traffic for 60 consecutive days may pause automatically.
+- **Credit Card Required**: No.
+
+---
+
+## 14. Local Tunneling, Webhooks & Ingress
+
+Test external webhooks and share local development instances without router port forwarding or subscription fees:
+
+### [Cloudflare Tunnel (`cloudflared`)](https://www.cloudflare.com/products/tunnel/)
+- **Allocation**:
+  - 100% Free with **zero bandwidth limits**.
+  - Up to 1,000 active tunnels per account.
+  - Automatic Let's Encrypt SSL and DDoS protection on your custom domain.
+- **Why it matters**: Safely expose local development servers, private home servers, or internal Docker containers to the public internet through Cloudflare without opening any incoming firewall ports.
+- **Credit Card Required**: No.
+
+### [smee.io](https://smee.io/)
+- **Allocation**:
+  - Free open-source webhook payload delivery proxy provided by GitHub.
+  - Forwards external webhooks (Stripe, GitHub, Clerk) directly to your local development environment via simple CLI or client library.
+- **Credit Card Required**: No.
+
+---
+
+## 15. High-Speed Search & Autocomplete
+
+### [Algolia (Build Plan)](https://www.algolia.com/)
+- **Allocation**:
+  - **10,000 search requests per month**.
+  - 50,000 searchable records.
+  - Up to 10 distinct indices.
+  - Instant typo tolerance, geo-search, and ranking rules.
+- **Best Use**: Instant product search, documentation autocomplete, and lightning-fast search bars.
+- **Credit Card Required**: No.
+
+---
+
+## 16. Multi-Tenant Auth Alternatives
+
+### [Kinde](https://kinde.com/)
+- **Allocation**:
+  - **10,500 Monthly Active Users (MAUs)**.
+  - Up to 5 Monthly Active Organizations (MAOs).
+  - Social logins, passwordless magic links, Multi-Factor Authentication (MFA), and custom domains.
+  - Built-in Role-Based Access Control (RBAC) and user management.
+- **Best Use**: B2B SaaS platforms and applications requiring multi-tenant organizational structure.
+- **Credit Card Required**: No.
+
+---
+
+## 17. Scale-to-Zero Container Hosting
+
+### [Koyeb (Hobby Tier)](https://www.koyeb.com/)
+- **Allocation**:
+  - 1 free Web Service with **512 MB RAM, 0.1 vCPU, and 2 GB SSD**.
+  - **100 GB outbound bandwidth per month**.
+  - Automatic scale-to-zero when there is no incoming traffic.
+  - Deployed in Frankfurt or Washington, D.C.
+- **Best Use**: Docker microservices, background queues, and lightweight APIs.
+- **Credit Card Required**: No.
+
+---
+
 ## 🚀 Explore the Dropout Developer Platforms
 
 Level up your engineering career without spending money on expensive bootcamps or coaching centers:
@@ -324,6 +459,29 @@ An integrated web workspace combining intelligent developer tooling, code genera
 - **Database**: Turso libSQL (500M row reads/mo distributed globally).
 - **Scheduled Jobs**: Upstash QStash (500 requests/day).
 - **Monthly Cost**: **$0.00**
+
+---
+
+### Recipe D: The Free AI Agent & RAG Stack
+*Best for: Autonomous AI agents, semantic document retrieval, and chatbot backends.*
+
+```
+[Users]
+   │
+   ▼
+[Cloudflare Pages] (Chat UI / Web Interface)
+   │
+   ▼
+[Google Cloud Run] (FastAPI / LangChain / LlamaIndex / Agentic Backend)
+   │
+   ├─► [Qdrant Cloud / Pinecone] (Vector Embeddings Store for RAG Search)
+   ├─► [Supabase Postgres] (User Records, Auth & Chat History Sessions)
+   ├─► [Upstash Redis] (Rate Limiting & Agent Short-Term Memory)
+   ├─► [Resend] (Transactional Alerts & Email Magic Links)
+   └─► [Cloudflare Tunnel] (Secure Webhook Ingress from Third-Party Providers)
+```
+- **Monthly Cost**: **$0.00**
+- **Capabilities**: Up to 1,000,000 searchable vector embeddings, 2 million monthly API requests, and 3,000 monthly notification emails.
 
 ---
 
