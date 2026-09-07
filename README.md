@@ -9,6 +9,11 @@
 
 *Official Companion to the deep-dive guide: [Best Free Developer Resources to Host Full-Stack Apps](https://dropoutdeveloper.in/free-developer-resources/)*.
 
+> [!TIP]
+> ### 🚀 Supercharge Your Learning & Development with Dropout Developer
+> - 🎓 **[Dropout Developer Learn](https://learn.dropoutdeveloper.in)**: Free, structured learning paths and roadmaps to master modern web development, backend engineering, and cloud deployment from scratch.
+> - ⚡ **[Dropout Developer AI Platform](https://app.dropoutdeveloper.in)**: Complete AI workspace equipped with **Dropout Agent**, **AI App Builder**, automated code generators, error debuggers, and interactive AI coding exams.
+
 ---
 
 ## 📌 Table of Contents
@@ -25,6 +30,7 @@
 - [8. CI/CD & Automated Cron Jobs](#8-cicd--automated-cron-jobs)
 - [9. Monitoring, Uptime & Error Tracking](#9-monitoring-uptime--error-tracking)
 - [10. Browser-Based Developer Tools](#10-browser-based-developer-tools)
+- [🚀 Explore the Dropout Developer Platforms](#-explore-the-dropout-developer-platforms)
 - [🏗️ $0 Production Architecture Recipes](#️-0-production-architecture-recipes)
   - [Recipe A: The Modern Full-Stack App](#recipe-a-the-modern-full-stack-web-app)
   - [Recipe B: Heavy Backend & Background Workers](#recipe-b-heavy-backend--docker-workers)
@@ -249,6 +255,27 @@ Eliminate local CLI overhead and test payloads directly inside the browser using
 - **[Free Online JSON Formatter](https://dropoutdeveloper.in/json-formatter)**: Validate, inspect, beautify, and minify JSON payloads locally in your browser.
 - **[LLM Token Counter & Estimator](https://dropoutdeveloper.in/token-counter)**: Calculate input/output tokens and cost estimates across GPT-4o, Claude 3.5, and Gemini before making batch API calls.
 - **[Free Developer Utilities Suite](https://dropoutdeveloper.in/tools)**: Browser-based utilities for web developers and DevOps engineers.
+
+---
+
+## 🚀 Explore the Dropout Developer Platforms
+
+Level up your engineering career without spending money on expensive bootcamps or coaching centers:
+
+### 🎓 [Dropout Developer Learn (learn.dropoutdeveloper.in)](https://learn.dropoutdeveloper.in)
+Free, high-impact learning paths tailored for self-taught developers, college students, and engineers looking to upskill:
+- **Zero-Cost Roadmaps**: Step-by-step guides covering Full-Stack, Backend, DevOps, and AI Engineering.
+- **Hands-On Projects**: Build real production systems backed by permanent free-tier cloud architectures.
+- **Career & Interview Prep**: Practical tips to bypass mass-recruiter traps and land high-paying software roles.
+👉 Start learning at **[learn.dropoutdeveloper.in](https://learn.dropoutdeveloper.in)**.
+
+### ⚡ [Dropout Developer AI Platform (app.dropoutdeveloper.in)](https://app.dropoutdeveloper.in)
+An integrated web workspace combining intelligent developer tooling, code generators, and autonomous coding agents:
+- **Dropout Agent**: Autonomous conversational assistant tuned for real-world programming challenges.
+- **AI App Builder**: Visual stepper that scaffolds full-stack applications with clean architecture.
+- **AI Code Tools**: Generate boilerplate, pinpoint syntax or runtime bugs, and review pull requests instantly.
+- **AI Exams & Quizzes**: Practice algorithmic problem-solving and test your coding skills under real conditions.
+👉 Launch the workspace at **[app.dropoutdeveloper.in](https://app.dropoutdeveloper.in)**.
 
 ---
 

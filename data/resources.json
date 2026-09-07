@@ -203,6 +203,24 @@
       "cardRequired": false,
       "bestFor": "Preventing unexpected AI API bills before executing LLM batches",
       "tags": ["tools", "ai", "token-counter", "llm", "cost-estimator"]
+    },
+    {
+      "name": "Dropout Developer Learn",
+      "category": "Developer Tools",
+      "url": "https://learn.dropoutdeveloper.in",
+      "freeTier": "100% Free structured developer learning paths, project guides, and roadmaps",
+      "cardRequired": false,
+      "bestFor": "Mastering full-stack web development, backend engineering, and cloud deployment",
+      "tags": ["learn", "roadmap", "education", "fullstack", "free-courses"]
+    },
+    {
+      "name": "Dropout Developer AI Platform & Agent",
+      "category": "Developer Tools",
+      "url": "https://app.dropoutdeveloper.in",
+      "freeTier": "Free developer AI workspace featuring Dropout Agent, AI App Builder, code debugger, and exams",
+      "cardRequired": false,
+      "bestFor": "Autonomous AI coding assistance, app scaffolding, and error debugging",
+      "tags": ["ai-assistant", "ai-agent", "app-builder", "code-generator", "debugger"]
     }
   ]
 }
