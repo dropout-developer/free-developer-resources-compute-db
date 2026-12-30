@@ -83,6 +83,7 @@ Most cloud tutorials instruct beginners to spin up AWS EC2 instances, AWS RDS, o
 | **[Algolia](https://www.algolia.com/)** | Search Engine | 10,000 search requests/mo, 50,000 records | **No** | Instant autocomplete, product search, fast filters |
 | **[Koyeb](https://www.koyeb.com/)** | Container Compute | 1 Web Service (512 MB RAM, 2 GB SSD), 100 GB egress | **No** | Scale-to-zero Docker web services & microservices |
 | **[GitHub Actions](https://github.com/features/actions)** | CI/CD | 2,000 free runner minutes/mo (Unlimited on public repos) | **No** | Automated tests, linting, and continuous deployment |
+| **[Zipline](https://zipline.fast/pricing)** | CI/CD | 12,000 vCPU-minutes/mo on Linux runners for GitHub Actions | **No** | GitHub Actions builds and tests on 2 to 64 vCPU machines |
 
 ---
 
@@ -246,6 +247,13 @@ Do not spend weeks hand-rolling JWT handling, bcrypt hashing, and password reset
   - Unlimited scheduled HTTP requests down to 1-minute intervals.
   - Execution history, failure alerts, and email notifications.
 - **Best Use**: Database keep-alive pings, RSS ingestion, and cleanup routines.
+
+### [Zipline](https://zipline.fast/pricing)
+- **Allocation**:
+  - 12,000 vCPU-minutes per month on Linux runners for GitHub Actions (6,000 minutes on the 2 vCPU size).
+  - 500 GiB of GitHub Actions cache. Entries not used for 7 days are removed.
+  - No credit card required. Once the minutes are used up, jobs wait until a card is added.
+- **Best Use**: GitHub Actions builds and tests that need more CPU or memory.
 
 ---
 
